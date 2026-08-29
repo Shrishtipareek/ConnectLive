@@ -1,0 +1,107 @@
+.landingPageContainer {
+width: 100%;
+min-height: 100vh;
+background: linear-gradient(135deg, #050716, #091129, #050817);
+color: white;
+overflow-x: hidden;
+}
+
+.landingPageContainer nav {
+padding: 25px 60px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.landingPageContainer nav h2 {
+font-size: 2rem;
+font-weight: 700;
+color: #00f2fe;
+}
+
+.navlist {
+display: flex;
+gap: 30px;
+align-items: center;
+}
+
+.navlist p {
+cursor: pointer;
+transition: .3s;
+}
+
+.navlist p:hover {
+color: #00f2fe;
+}
+
+.landingMainContainer {
+min-height: 85vh;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 0 80px;
+}
+
+.landingMainContainer > div:first-child {
+max-width: 700px;
+}
+
+.landingMainContainer h1 {
+font-size: 4rem;
+line-height: 1.1;
+margin-bottom: 20px;
+}
+
+.landingMainContainer h1 span {
+color: #00f2fe;
+}
+
+.landingMainContainer p {
+font-size: 1.3rem;
+color: #cbd5e1;
+}
+
+.landingMainContainer div[role="button"] {
+margin-top: 35px;
+display: inline-block;
+padding: 18px 35px;
+border-radius: 15px;
+background: linear-gradient(90deg, #00f2fe, #4facfe);
+box-shadow: 0 0 25px rgba(0, 242, 254, .4);
+}
+
+.landingMainContainer div[role="button"] a {
+color: white;
+text-decoration: none;
+font-size: 1.1rem;
+font-weight: 600;
+}
+
+.landingMainContainer img {
+width: 500px;
+max-width: 100%;
+}
+
+.navBar {
+display: flex;
+justify-content: space-between;
+padding: 20px;
+}
+
+.meetContainer {
+display: flex;
+justify-content: center;
+gap: 50px;
+min-height: 80vh;
+}
+
+.leftPanel,
+.rightPanel {
+display: flex;
+align-items: center;
+}
+
+.rightPanel img {
+width: 30vw;
+border-radius: 20px;
+}
