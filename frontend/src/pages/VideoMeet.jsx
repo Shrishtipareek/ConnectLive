@@ -117,6 +117,7 @@ export default function VideoMeetComponent() {
         if (video !== false || audio !== false) {
             getUserMedia();
         }
+        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [video, audio]);
 
     // ── 3. getUserMedia with current toggle state ─────────────────────────────
@@ -213,6 +214,7 @@ export default function VideoMeetComponent() {
     // ── 4. Screen share ───────────────────────────────────────────────────────
     useEffect(() => {
         if (screen) getDisplayMedia();
+        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [screen]);
 
     const getDisplayMedia = () => {
